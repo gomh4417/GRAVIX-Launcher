@@ -2,15 +2,16 @@
 
 네 명이 한 공간에서 서로 다른 중력으로 움직이는 협동 탈출 게임입니다.
 
-**[Windows 런처 다운로드](https://github.com/gomh4417/GRAVIX-Launcher/releases/latest/download/GRAVIX-Launcher-Windows.zip)**　·　**[Mac 런처 다운로드](https://github.com/gomh4417/GRAVIX-Launcher/releases/latest/download/GRAVIX-Launcher-macOS.zip)**
+**[Windows 런처 다운로드](https://github.com/gomh4417/GRAVIX-Launcher/releases/latest/download/GRAVIX-Launcher-Windows.exe)**　·　**[Mac 런처 다운로드](https://github.com/gomh4417/GRAVIX-Launcher/releases/latest/download/GRAVIX-Launcher-macOS.zip)**
 
 ## 설치 위치 선택
 
-1. 위에서 내 운영체제에 맞는 ZIP 하나를 다운로드하고 압축을 풉니다.
-2. Windows에서는 **GRAVIX Launcher.exe**, Mac에서는 **GRAVIX Launcher.app**을 실행합니다.
-3. **폴더 선택**으로 원하는 위치를 정하고 설치합니다. 선택한 폴더 아래에 `GRAVIX Launcher` 폴더를 만듭니다. 다음 실행부터는 설치 위치를 기억합니다.
+- **Windows**에서는 **GRAVIX-Launcher-Windows.exe** 하나만 받아 실행하세요. ZIP을 직접 풀 필요가 없습니다.
+- **Mac**에서는 ZIP을 풀고 **GRAVIX Launcher.app**을 실행하세요.
 
-기존 런처 1.0 사용자는 **새 런처를 한 번 받아 주세요.** 기본 위치를 선택하면 이전 런처로 받은 게임을 검사하고 정상 파일을 재사용합니다. 다른 위치를 선택하면 게임을 새로 받고 이전 설치본은 남겨 둡니다. 플레이어는 GitHub나 Unity 계정이 필요 없습니다.
+**폴더 선택**으로 원하는 위치를 정하고 설치합니다. 선택한 폴더 아래에 `GRAVIX Launcher` 폴더를 만듭니다. 다음 실행부터는 설치 위치를 기억합니다.
+
+런처 1.1.1보다 이전 버전을 쓰고 있다면 **새 런처를 한 번 받아 주세요.** 기본 위치를 선택하면 이전 런처로 받은 게임을 검사하고 정상 파일을 재사용합니다. 다른 위치를 선택하면 게임을 새로 받고 이전 설치본은 남겨 둡니다. 플레이어는 GitHub나 Unity 계정이 필요 없습니다.
 
 - Windows 기본 위치는 `%LOCALAPPDATA%\GRAVIX Launcher`입니다. 설치 후 시작 메뉴에서 **GRAVIX**를 검색해 실행하세요.
 - Mac 기본 위치는 `~/Library/Application Support/GRAVIX Launcher`입니다. 다시 실행할 때 **Option**을 누르면 자동 시작을 멈추고 위치를 바꿀 수 있습니다.
